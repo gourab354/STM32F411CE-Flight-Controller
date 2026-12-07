@@ -1,0 +1,548 @@
+(kicad_sch
+	(version 20250610)
+	(generator "aot-fc-gen")
+	(uuid "a6b5ae4c-3832-5209-b897-52591cd91629")
+	(paper "A3")
+	(title_block
+		(title "AOT-F411 FC v1.0 — Root Architecture")
+		(date "2026-12-07")
+		(rev "1.0")
+		(company "Gourab Dutta | BCL-AOT-0081")
+		(comment 1 "AOT-F411 FC v1.0 | Target: INAV 9.0.1 STM32F411CE")
+	)
+	(lib_symbols
+	(symbol "Mechanical:Fiducial"
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FID"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "fiducial marker"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Fiducial*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fiducial_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Mechanical:MountingHole_Pad"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 0 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*Pad*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_0_1"
+			(circle
+				(center 0 1.27)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_1_1"
+			(pin input line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
+	(text "AOT-F411 FC v1.0 | STM32F411CEU6 INAV 9.0.1 Flight Controller" (exclude_from_sim no) (at 40 30 0) (effects (font (size 3.0 3.0) bold)) (uuid "4b5e5475-9916-5af8-a71b-eff321094fb5"))
+	(text "Designer: Gourab Dutta | Build Club ID: BCL-AOT-0081" (exclude_from_sim no) (at 40 40 0) (effects (font (size 2.0 2.0) bold)) (uuid "e5bcbca0-b596-5479-bf2c-dbeeedcf23df"))
+	(symbol (lib_id "Mechanical:MountingHole_Pad") (at 270.51 74.93 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "9d256fd9-bd54-5b5b-a3d8-78e5fba2c5c0")
+		(property "Reference" "H1" (at 270.51 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3_Hole" (at 270.51 77.47000000000001 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "AOT_Pads:MountingHole_3.2mm_M3_4.6mmPad" (at 270.51 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 270.51 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "de74365c-5023-54d0-ae80-9ae55cefa37a"))
+		(instances
+			(project "aot-f411-fc"
+				(path "/a6b5ae4c-3832-5209-b897-52591cd91629"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 270.51 77.47) (xy 270.51 82.55)) (stroke (width 0) (type default)) (uuid "5cf1c162-38e1-58bf-92e5-25138ccb8d88"))
+	(symbol (lib_id "power:GND") (at 270.51 82.55 0) (unit 1)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (dnp no)
+		(uuid "19ef765b-023b-57c5-b49a-337e9b8508c5")
+		(property "Reference" "#PWR141" (at 270.51 80.00999999999999 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 270.51 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 270.51 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 270.51 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "a45be5e4-1b2e-5cd1-bb94-19ab6241cd4d"))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (reference "#PWR141") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:MountingHole_Pad") (at 289.56 74.93 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "bbb554d3-add4-5832-8ece-5f68c99ca3bc")
+		(property "Reference" "H2" (at 289.56 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3_Hole" (at 289.56 77.47000000000001 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "AOT_Pads:MountingHole_3.2mm_M3_4.6mmPad" (at 289.56 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 289.56 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "d6de20da-c0a5-5990-b667-30f8c8a18628"))
+		(instances
+			(project "aot-f411-fc"
+				(path "/a6b5ae4c-3832-5209-b897-52591cd91629"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 289.56 77.47) (xy 289.56 82.55)) (stroke (width 0) (type default)) (uuid "1a8c4305-260b-589d-a318-b8cbd358c4c2"))
+	(symbol (lib_id "power:GND") (at 289.56 82.55 0) (unit 1)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (dnp no)
+		(uuid "ea9c3f27-525a-5b7f-a124-c6af18b43682")
+		(property "Reference" "#PWR142" (at 289.56 80.00999999999999 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 289.56 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 289.56 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 289.56 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "25fe6dc3-a654-5469-8331-e1f2a842ae61"))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (reference "#PWR142") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:MountingHole_Pad") (at 309.88 74.93 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "ddd80d3b-701d-5ea5-a6b7-d5bef395eb6a")
+		(property "Reference" "H3" (at 309.88 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3_Hole" (at 309.88 77.47000000000001 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "AOT_Pads:MountingHole_3.2mm_M3_4.6mmPad" (at 309.88 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 309.88 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "552b9f8d-62c9-5e42-9331-6afed9c62a1f"))
+		(instances
+			(project "aot-f411-fc"
+				(path "/a6b5ae4c-3832-5209-b897-52591cd91629"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 309.88 77.47) (xy 309.88 82.55)) (stroke (width 0) (type default)) (uuid "68a1f237-f7de-5698-ba82-2a6a6881a53e"))
+	(symbol (lib_id "power:GND") (at 309.88 82.55 0) (unit 1)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (dnp no)
+		(uuid "fe2a8ea4-25bf-5e84-afcc-e97418a5e8c5")
+		(property "Reference" "#PWR143" (at 309.88 80.00999999999999 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 309.88 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 309.88 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 309.88 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "07227cb7-56ea-59f1-9434-6904cd98fbd3"))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (reference "#PWR143") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:MountingHole_Pad") (at 330.2 74.93 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "2c34f208-cf95-53c8-9289-4beba4eba4ad")
+		(property "Reference" "H4" (at 330.2 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3_Hole" (at 330.2 77.47000000000001 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "AOT_Pads:MountingHole_3.2mm_M3_4.6mmPad" (at 330.2 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 330.2 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0405b6d7-3234-56d3-935e-796121b633cb"))
+		(instances
+			(project "aot-f411-fc"
+				(path "/a6b5ae4c-3832-5209-b897-52591cd91629"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 330.2 77.47) (xy 330.2 82.55)) (stroke (width 0) (type default)) (uuid "b651bc2b-fa6a-5c8d-bf15-3ee90986eda6"))
+	(symbol (lib_id "power:GND") (at 330.2 82.55 0) (unit 1)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (dnp no)
+		(uuid "2f2c1db1-a1b3-5b67-9825-c1aa104bf6b3")
+		(property "Reference" "#PWR144" (at 330.2 80.00999999999999 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 330.2 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 330.2 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 330.2 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "89c81b73-3ad5-5c69-a19c-f398ecf5ab15"))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (reference "#PWR144") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:Fiducial") (at 270.51 110.49 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "7842cd16-fea5-52ba-ac25-d316104c80f1")
+		(property "Reference" "FID1" (at 270.51 107.94999999999999 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Fiducial" (at 270.51 113.03 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm" (at 270.51 110.49 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 270.51 110.49 0) (hide yes) (effects (font (size 1.27 1.27))))
+
+		(instances
+			(project "aot-f411-fc"
+				(path "/a6b5ae4c-3832-5209-b897-52591cd91629"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol (lib_id "Mechanical:Fiducial") (at 289.56 110.49 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "925555a8-d7a2-5625-94b4-c39c36fa85ce")
+		(property "Reference" "FID2" (at 289.56 107.94999999999999 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Fiducial" (at 289.56 113.03 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm" (at 289.56 110.49 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 289.56 110.49 0) (hide yes) (effects (font (size 1.27 1.27))))
+
+		(instances
+			(project "aot-f411-fc"
+				(path "/a6b5ae4c-3832-5209-b897-52591cd91629"
+					(reference "FID2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol (lib_id "Mechanical:Fiducial") (at 309.88 110.49 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "22601617-192c-58ed-b1db-1487ac1bcaa0")
+		(property "Reference" "FID3" (at 309.88 107.94999999999999 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Fiducial" (at 309.88 113.03 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm" (at 309.88 110.49 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 309.88 110.49 0) (hide yes) (effects (font (size 1.27 1.27))))
+
+		(instances
+			(project "aot-f411-fc"
+				(path "/a6b5ae4c-3832-5209-b897-52591cd91629"
+					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet (at 50 65) (size 80 55)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "d89d842a-1465-5e7a-92b1-7b7b3ca85dd1")
+		(property "Sheetname" "MCU, 25MHz Clock & USB-C" (at 50 63 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
+		(property "Sheetfile" "mcu_usb.kicad_sch" (at 50 123 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (page "2"))))
+	)
+	(sheet (at 160 65) (size 80 55)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "100aa53f-5fe8-5ec8-8657-426e70f1354d")
+		(property "Sheetname" "Power (VBAT Buck, OR-ing, 3V3 LDO)" (at 160 63 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
+		(property "Sheetfile" "power.kicad_sch" (at 160 123 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (page "3"))))
+	)
+	(sheet (at 50 145) (size 80 55)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "25305b57-cb1a-559c-b980-b0684d4893d4")
+		(property "Sheetname" "SPI2 Sensors & AT7456E OSD" (at 50 143 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
+		(property "Sheetfile" "sensors_osd.kicad_sch" (at 50 203 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (page "4"))))
+	)
+	(sheet (at 160 145) (size 80 55)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "dd4c0b1c-eb38-5411-94e3-8330cb90825f")
+		(property "Sheetname" "Connectors, SBUS, ADCs & Drivers" (at 160 143 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
+		(property "Sheetfile" "io_connectors.kicad_sch" (at 160 203 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "aot-f411-fc" (path "/a6b5ae4c-3832-5209-b897-52591cd91629" (page "5"))))
+	)
+
+	(sheet_instances (path "/" (page "1")))
+)

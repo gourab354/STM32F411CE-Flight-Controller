@@ -1,0 +1,55 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T16:47:53",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a6b5ae4c-3832-5209-b897-52591cd91629",
+            "violations": []
+        },
+        {
+            "path": "/MCU, 25MHz Clock & USB-C/",
+            "uuid_path": "/a6b5ae4c-3832-5209-b897-52591cd91629/d89d842a-1465-5e7a-92b1-7b7b3ca85dd1",
+            "violations": []
+        },
+        {
+            "path": "/Power (VBAT Buck, OR-ing, 3V3 LDO)/",
+            "uuid_path": "/a6b5ae4c-3832-5209-b897-52591cd91629/100aa53f-5fe8-5ec8-8657-426e70f1354d",
+            "violations": []
+        },
+        {
+            "path": "/SPI2 Sensors & AT7456E OSD/",
+            "uuid_path": "/a6b5ae4c-3832-5209-b897-52591cd91629/25305b57-cb1a-559c-b980-b0684d4893d4",
+            "violations": []
+        },
+        {
+            "path": "/Connectors, SBUS, ADCs & Drivers/",
+            "uuid_path": "/a6b5ae4c-3832-5209-b897-52591cd91629/dd4c0b1c-eb38-5411-94e3-8330cb90825f",
+            "violations": []
+        }
+    ],
+    "source": "aot-f411-fc.kicad_sch"
+}
